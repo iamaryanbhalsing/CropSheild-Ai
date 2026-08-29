@@ -2,6 +2,8 @@
 
 **Detect Early. Treat Precisely. Farm Smarter.**
 
+(The CropSheild-ai is at its very initial stage and is not optimized properly for all devices so we are working it and then we will deploy it)
+
 A mobile-first, edge-compatible, zero-connectivity platform that enables Indian farmers to detect crop diseases and pests early, receive precise organic/chemical treatment advice, and contribute to community-level outbreak containment.
 
 ## Project Structure
