@@ -1,0 +1,8 @@
+@echo off
+title CropShield AI - Flutter App
+
+cd /d "D:\SIH\Prototype\CropShield-AI-EndUser\CropShield-AI\cropshield_ai"
+echo Starting Flutter app on Chrome...
+echo.
+call C:\flutter\bin\flutter.bat run -d chrome --web-port=8080
+pause
