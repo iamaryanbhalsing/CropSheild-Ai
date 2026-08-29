@@ -1,0 +1,79 @@
+name: cropshield_ai
+description: "CropShield AI - Detect Early. Treat Precisely. Farm Smarter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  
+  # Local Storage (Offline-first)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Connectivity
+  connectivity_plus: ^5.0.2
+  
+  # Navigation
+  go_router: ^14.2.0
+  
+  # Networking
+  dio: ^5.4.1
+  
+  # Camera & Image
+  camera: ^0.10.5+9
+  image_picker: ^1.0.7
+  image: ^4.1.3
+  
+  # TFLite (for on-device ML)
+  tflite_flutter: ^0.10.4
+  
+  # Permissions
+  permission_handler: ^11.1.0
+  
+  # Location
+  geolocator: ^13.0.1
+  
+  # Path Provider
+  path_provider: ^2.1.1
+  
+  # UUID for scan IDs
+  uuid: ^4.2.1
+  
+  # Voice (TTS/STT)
+  flutter_tts: ^3.8.4
+  speech_to_text: ^6.6.0
+  
+  # Shared Preferences (for settings)
+  shared_preferences: ^2.2.2
+
+  # Map (OpenStreetMap - free, no API key)
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+flutter:
+  generate: true
+  uses-material-design: true
+  
+  assets:
+    - assets/models/
+    - assets/voice_packs/
+    - assets/images/
+    - assets/fonts/
+    - assets/remedies_knowledge_base.json

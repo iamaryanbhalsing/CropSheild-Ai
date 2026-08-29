@@ -1,0 +1,798 @@
+{
+  "rice": {
+    "Bacterial Blight": {
+      "organic": [
+        {
+          "name": "Neem Oil Spray",
+          "dosage": "5ml per liter of water",
+          "applicationRate": 2.5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 5ml neem oil with 1 liter water",
+            "Add 1ml liquid soap as emulsifier",
+            "Spray on affected areas in evening",
+            "Repeat every 7 days for 3 weeks"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Maintain proper water management",
+            "Avoid excess nitrogen fertilization"
+          ]
+        },
+        {
+          "name": "Panchagavya",
+          "dosage": "3% solution (30ml per liter)",
+          "applicationRate": 15,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 30ml Panchagavya in 1 liter water",
+            "Filter through cloth before spraying",
+            "Apply in early morning",
+            "Repeat at 10-day intervals"
+          ],
+          "prevention": [
+            "Use clean seeds",
+            "Maintain field hygiene",
+            "Proper drainage management"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Copper Hydroxide",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g copper hydroxide in 1 liter water",
+            "Spray uniformly on foliage",
+            "Apply during cool hours",
+            "Repeat after 10 days if needed"
+          ],
+          "prevention": [
+            "Use certified seeds",
+            "Balanced fertilization",
+            "Proper water management"
+          ]
+        }
+      ]
+    },
+    "Blast": {
+      "organic": [
+        {
+          "name": "Trichoderma Viride",
+          "dosage": "4g per liter of water",
+          "applicationRate": 2,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 4g Trichoderma in 1 liter water",
+            "Let it ferment for 6 hours",
+            "Spray on affected plants",
+            "Apply in evening for best results"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Balanced nitrogen application",
+            "Avoid late planting"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Tricyclazole",
+          "dosage": "0.6g per liter of water",
+          "applicationRate": 0.3,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 0.6g Tricyclazole in 1 liter water",
+            "Spray at first sign of disease",
+            "Ensure complete coverage",
+            "Repeat after 15 days"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper spacing between plants",
+            "Balanced nutrition"
+          ]
+        }
+      ]
+    },
+    "Brown Spot": {
+      "organic": [
+        {
+          "name": "Bordeaux Mixture",
+          "dosage": "1% solution (10g per liter)",
+          "applicationRate": 5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 10g Bordeaux mixture in 1 liter water",
+            "Add 2g lime to reduce acidity",
+            "Spray on both sides of leaves",
+            "Apply every 15 days"
+          ],
+          "prevention": [
+            "Use healthy seeds",
+            "Balanced fertilization",
+            "Proper water management"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Mancozeb",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g Mancozeb in 1 liter water",
+            "Spray evenly on foliage",
+            "Apply before rain expected",
+            "Repeat after 10 days"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Balanced nutrition",
+            "Proper drainage"
+          ]
+        }
+      ]
+    }
+  },
+  "wheat": {
+    "Rust": {
+      "organic": [
+        {
+          "name": "Sulfur Powder",
+          "dosage": "2g per liter of water",
+          "applicationRate": 1,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2g sulfur powder in 1 liter water",
+            "Add 1ml soap for better adhesion",
+            "Spray on affected leaves",
+            "Apply in dry weather"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Early sowing",
+            "Balanced fertilization"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Propiconazole",
+          "dosage": "1ml per liter of water",
+          "applicationRate": 0.5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 1ml Propiconazole in 1 liter water",
+            "Spray at first sign of rust",
+            "Ensure uniform coverage",
+            "Repeat after 15 days"
+          ],
+          "prevention": [
+            "Use certified seeds",
+            "Proper crop rotation",
+            "Balanced nutrition"
+          ]
+        }
+      ]
+    },
+    "Powdery Mildew": {
+      "organic": [
+        {
+          "name": "Baking Soda Solution",
+          "dosage": "5g per liter of water",
+          "applicationRate": 2.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 5g baking soda in 1 liter water",
+            "Add 2ml liquid soap",
+            "Spray on both sides of leaves",
+            "Apply weekly"
+          ],
+          "prevention": [
+            "Proper spacing",
+            "Good air circulation",
+            "Avoid overhead irrigation"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Sulfur Fungicide",
+          "dosage": "3g per liter of water",
+          "applicationRate": 1.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 3g sulfur in 1 liter water",
+            "Spray when temperature is below 30°C",
+            "Apply every 7-10 days",
+            "Do not apply during flowering"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper crop rotation",
+            "Balanced nitrogen"
+          ]
+        }
+      ]
+    }
+  },
+  "tomato": {
+    "Late Blight": {
+      "organic": [
+        {
+          "name": "Bordeaux Mixture",
+          "dosage": "1% solution (10g per liter)",
+          "applicationRate": 5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 10g Bordeaux mixture in 1 liter water",
+            "Add 2g lime",
+            "Spray on foliage thoroughly",
+            "Apply every 7-10 days"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper spacing",
+            "Avoid overhead watering"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Metalaxyl + Mancozeb",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g in 1 liter water",
+            "Spray at first sign of disease",
+            "Repeat every 7-10 days",
+            "Alternate with other fungicides"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper crop rotation",
+            "Remove infected plants"
+          ]
+        }
+      ]
+    },
+    "Early Blight": {
+      "organic": [
+        {
+          "name": "Neem Extract",
+          "dosage": "10ml per liter of water",
+          "applicationRate": 5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 10ml neem extract in 1 liter water",
+            "Spray on affected plants",
+            "Apply in evening",
+            "Repeat every 7 days"
+          ],
+          "prevention": [
+            "Mulching",
+            "Proper spacing",
+            "Balanced nutrition"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Chlorothalonil",
+          "dosage": "2g per liter of water",
+          "applicationRate": 1,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2g Chlorothalonil in 1 liter water",
+            "Spray on both sides of leaves",
+            "Apply before disease appears",
+            "Repeat every 10 days"
+          ],
+          "prevention": [
+            "Crop rotation",
+            "Remove crop debris",
+            "Balanced fertilization"
+          ]
+        }
+      ]
+    }
+  },
+  "potato": {
+    "Late Blight": {
+      "organic": [
+        {
+          "name": "Bordeaux Mixture",
+          "dosage": "1% solution (10g per liter)",
+          "applicationRate": 5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 10g Bordeaux mixture in 1 liter water",
+            "Add 2g lime",
+            "Spray on foliage",
+            "Apply every 7-10 days"
+          ],
+          "prevention": [
+            "Use certified tubers",
+            "Proper hilling",
+            "Avoid overhead irrigation"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Mancozeb",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g Mancozeb in 1 liter water",
+            "Spray at first sign of disease",
+            "Ensure complete coverage",
+            "Repeat after 7 days"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper crop rotation",
+            "Remove infected plants"
+          ]
+        }
+      ]
+    }
+  },
+  "chilli": {
+    "Anthracnose": {
+      "organic": [
+        {
+          "name": "Trichoderma Viride",
+          "dosage": "4g per liter of water",
+          "applicationRate": 2,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 4g Trichoderma in 1 liter water",
+            "Ferment for 6 hours",
+            "Spray on affected plants",
+            "Apply in evening"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper spacing",
+            "Balanced fertilization"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Carbendazim",
+          "dosage": "1g per liter of water",
+          "applicationRate": 0.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 1g Carbendazim in 1 liter water",
+            "Spray at first sign of disease",
+            "Repeat every 10 days",
+            "Do not apply near harvest"
+          ],
+          "prevention": [
+            "Use certified seeds",
+            "Crop rotation",
+            "Field sanitation"
+          ]
+        }
+      ]
+    }
+  },
+  "cotton": {
+    "Boll Rot": {
+      "organic": [
+        {
+          "name": "Pseudomonas fluorescens",
+          "dosage": "5g per liter of water",
+          "applicationRate": 2.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 5g Pseudomonas in 1 liter water",
+            "Ferment for 24 hours",
+            "Spray on bolls",
+            "Apply during flowering"
+          ],
+          "prevention": [
+            "Proper spacing",
+            "Balanced nutrition",
+            "Avoid excess moisture"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Copper Oxychloride",
+          "dosage": "3g per liter of water",
+          "applicationRate": 1.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 3g Copper Oxychloride in 1 liter water",
+            "Spray on affected areas",
+            "Apply during cool hours",
+            "Repeat after 10 days"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper irrigation management",
+            "Balanced fertilization"
+          ]
+        }
+      ]
+    }
+  },
+  "sugarcane": {
+    "Red Rot": {
+      "organic": [
+        {
+          "name": "Trichoderma Viride",
+          "dosage": "4g per liter of water",
+          "applicationRate": 2,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 4g Trichoderma in 1 liter water",
+            "Apply to setts before planting",
+            "Also spray on standing crop",
+            "Repeat monthly"
+          ],
+          "prevention": [
+            "Use disease-free setts",
+            "Treat setts before planting",
+            "Proper drainage"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Metalaxyl",
+          "dosage": "2ml per liter of water",
+          "applicationRate": 1,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 2ml Metalaxyl in 1 liter water",
+            "Dip setts before planting",
+            "Spray on standing crop",
+            "Apply at 30-day intervals"
+          ],
+          "prevention": [
+            "Use resistant varieties",
+            "Proper crop rotation",
+            "Balanced nutrition"
+          ]
+        }
+      ]
+    }
+  },
+  "maize": {
+    "Downy Mildew": {
+      "organic": [
+        {
+          "name": "Neem Oil",
+          "dosage": "5ml per liter of water",
+          "applicationRate": 2.5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 5ml neem oil in 1 liter water",
+            "Add 1ml soap",
+            "Spray on affected plants",
+            "Apply weekly"
+          ],
+          "prevention": [
+            "Use resistant hybrids",
+            "Proper seed treatment",
+            "Balanced nutrition"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Metalaxyl + Mancozeb",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g in 1 liter water",
+            "Spray at first sign of disease",
+            "Repeat every 10 days",
+            "Ensure complete coverage"
+          ],
+          "prevention": [
+            "Use resistant hybrids",
+            "Seed treatment",
+            "Proper crop rotation"
+          ]
+        }
+      ]
+    }
+  },
+  "orange": {
+    "Canker": {
+      "organic": [
+        {
+          "name": "Neem Oil Spray",
+          "dosage": "5ml per liter of water",
+          "applicationRate": 2.5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 5ml neem oil with 1 liter water",
+            "Add 1ml liquid soap as emulsifier",
+            "Spray on affected branches and leaves",
+            "Repeat every 7 days for 3 weeks"
+          ],
+          "prevention": [
+            "Use disease-free nursery stock",
+            "Prune infected branches",
+            "Control citrus leaf miner"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Copper Oxychloride",
+          "dosage": "3g per liter of water",
+          "applicationRate": 1.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 3g copper oxychloride in 1 liter water",
+            "Spray on canopy thoroughly",
+            "Apply after pruning wounds heal",
+            "Repeat every 14 days"
+          ],
+          "prevention": [
+            "Use disease-free nursery stock",
+            "Prune and burn infected branches",
+            "Avoid overhead irrigation"
+          ]
+        }
+      ]
+    },
+    "Black Spot": {
+      "organic": [
+        {
+          "name": "Bordeaux Mixture",
+          "dosage": "1% solution (10g per liter)",
+          "applicationRate": 5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 10g Bordeaux mixture in 1 liter water",
+            "Add 2g lime",
+            "Spray on fruit and foliage",
+            "Apply during wet season"
+          ],
+          "prevention": [
+            "Remove fallen infected fruits",
+            "Prune for air circulation",
+            "Use resistant rootstock"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Mancozeb",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g Mancozeb in 1 liter water",
+            "Spray on fruit and canopy",
+            "Apply before rainy season",
+            "Repeat every 14 days"
+          ],
+          "prevention": [
+            "Remove infected fruits",
+            "Prune for air circulation",
+            "Use resistant varieties"
+          ]
+        }
+      ]
+    },
+    "Greening": {
+      "organic": [
+        {
+          "name": "No organic cure available",
+          "dosage": "N/A",
+          "applicationRate": 0,
+          "unit": "N/A",
+          "instructions": [
+            "Remove and destroy infected trees immediately",
+            "Control Asian citrus psyllid vector",
+            "Use yellow sticky traps for monitoring"
+          ],
+          "prevention": [
+            "Use certified disease-free nursery stock",
+            "Control psyllid population",
+            "Monitor orchard regularly"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Imidacloprid (for psyllid control)",
+          "dosage": "0.5ml per liter of water",
+          "applicationRate": 0.25,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 0.5ml imidacloprid in 1 liter water",
+            "Spray on tree trunk and canopy",
+            "Target psyllid vector",
+            "Apply quarterly"
+          ],
+          "prevention": [
+            "Use disease-free nursery stock",
+            "Control psyllid vector",
+            "Roguing infected trees"
+          ]
+        }
+      ]
+    }
+  },
+  "pomegranate": {
+    "Bacterial Blight": {
+      "organic": [
+        {
+          "name": "Pseudomonas fluorescens",
+          "dosage": "5g per liter of water",
+          "applicationRate": 2.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 5g Pseudomonas in 1 liter water",
+            "Ferment for 24 hours",
+            "Spray on affected branches and fruits",
+            "Apply during monsoon season"
+          ],
+          "prevention": [
+            "Use disease-free planting material",
+            "Improve drainage around trees",
+            "Prune and burn infected parts"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Copper Oxychloride",
+          "dosage": "3g per liter of water",
+          "applicationRate": 1.5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 3g copper oxychloride in 1 liter water",
+            "Spray on canopy and fruits",
+            "Apply before monsoon onset",
+            "Repeat every 14 days"
+          ],
+          "prevention": [
+            "Use disease-free planting material",
+            "Improve drainage",
+            "Remove and destroy infected fruits"
+          ]
+        }
+      ]
+    },
+    "Anthracnose": {
+      "organic": [
+        {
+          "name": "Trichoderma Viride",
+          "dosage": "4g per liter of water",
+          "applicationRate": 2,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 4g Trichoderma in 1 liter water",
+            "Ferment for 6 hours",
+            "Spray on affected fruits and branches",
+            "Apply during flowering"
+          ],
+          "prevention": [
+            "Remove mummified fruits",
+            "Improve air circulation",
+            "Balanced fertilization"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Azoxystrobin",
+          "dosage": "1ml per liter of water",
+          "applicationRate": 0.5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 1ml Azoxystrobin in 1 liter water",
+            "Spray on fruits at first sign",
+            "Repeat every 10 days",
+            "Do not apply near harvest"
+          ],
+          "prevention": [
+            "Remove infected fruits promptly",
+            "Prune to improve airflow",
+            "Maintain tree nutrition"
+          ]
+        }
+      ]
+    },
+    "Cercospora Fruit Spot": {
+      "organic": [
+        {
+          "name": "Neem Oil Spray",
+          "dosage": "5ml per liter of water",
+          "applicationRate": 2.5,
+          "unit": "ml per sq meter",
+          "instructions": [
+            "Mix 5ml neem oil in 1 liter water",
+            "Add 1ml liquid soap",
+            "Spray on fruits and leaves",
+            "Apply weekly during wet season"
+          ],
+          "prevention": [
+            "Remove fallen leaves",
+            "Maintain proper spacing",
+            "Balanced irrigation"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Mancozeb",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g Mancozeb in 1 liter water",
+            "Spray on canopy and fruits",
+            "Apply during wet season",
+            "Repeat every 14 days"
+          ],
+          "prevention": [
+            "Remove fallen leaves and debris",
+            "Maintain tree nutrition",
+            "Ensure adequate spacing"
+          ]
+        }
+      ]
+    },
+    "Alternaria Fruit Spot": {
+      "organic": [
+        {
+          "name": "Bordeaux Mixture",
+          "dosage": "1% solution (10g per liter)",
+          "applicationRate": 5,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 10g Bordeaux mixture in 1 liter water",
+            "Add 2g lime",
+            "Spray on fruits and foliage",
+            "Apply at fruit set stage"
+          ],
+          "prevention": [
+            "Remove infected fruits",
+            "Maintain balanced irrigation",
+            "Prune for canopy airflow"
+          ]
+        }
+      ],
+      "chemical": [
+        {
+          "name": "Copper Hydroxide",
+          "dosage": "2.5g per liter of water",
+          "applicationRate": 1.25,
+          "unit": "g per sq meter",
+          "instructions": [
+            "Mix 2.5g copper hydroxide in 1 liter water",
+            "Spray on affected areas",
+            "Apply during humid weather",
+            "Repeat every 10 days"
+          ],
+          "prevention": [
+            "Remove infected fruits promptly",
+            "Maintain balanced irrigation",
+            "Prune to improve airflow"
+          ]
+        }
+      ]
+    }
+  }
+}

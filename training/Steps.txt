@@ -1,0 +1,27 @@
+Implementation Plan
+Step 1: Dataset Download Script
+Python script to download from Kaggle/HuggingFace
+Merge all datasets into unified train/val/test structure
+Handle class name normalization across different dataset naming conventions
+Step 2: Training Script (train_model.py)
+MobileNetV2 transfer learning
+Data augmentation pipeline
+Two-phase training (head freeze → fine-tune)
+Accuracy/loss plotting
+Best model checkpointing
+Step 3: TFLite Export (export_tflite.py)
+Convert trained model to quantized TFLite
+Generate labels.txt
+Generate model_info.json
+Step 4: Flutter Integration
+Rewrite ml_service.dart with real TFLite inference
+Update crop_type.dart for 10 crops
+Update remedies_knowledge_base.json for all diseases
+Update risk_prediction_service.dart and weather_advisory_service.dart
+Update tests
+Step 5: Verification
+Test model inference with sample images
+Run full Flutter test suite
+Verify end-to-end flow
+I'm ready to start implementing. Waiting for execution mode to begin.
+

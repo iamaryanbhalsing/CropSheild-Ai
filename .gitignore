@@ -1,0 +1,61 @@
+# ---- General Python artifacts (match any subdir, but only where present) ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+*.egg
+MANIFEST
+develop-eggs/
+.installed.cfg
+
+# ---- Secrets ----
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# ---- Flutter/Dart (safe, non-conflicting) ----
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/build/
+*.iml
+.idea/
+.vscode/
+*.class
+*.log
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+app.*.symbols
+app.*.map.json
+**/ios/Flutter/.last_build_id
+
+# ---- Training regeneratable artifacts ----
+training/data/test/
+training/data/train/
+training/data/val/
+training/logs/
+*.keras
+*.h5
+
+# ---- OS / editor ----
+Thumbs.db
+Desktop.ini
