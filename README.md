@@ -70,30 +70,6 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 ```
 
-## Development Phases
-
-- [x] Phase 0: Foundation (Project setup, theme, navigation)
-- [ ] Phase 1: Core Offline Diagnosis
-- [ ] Phase 2: Advisory & Dosage Calculator
-- [ ] Phase 3: Voice & Localization
-- [ ] Phase 4: Weather Integration & Early Prediction
-- [ ] Phase 5: Community Heatmaps & Backend Sync
-- [ ] Phase 6: Polish, Testing & Pilot
-- [ ] Phase 7: Scale & Continuous Improvement
-
-## Design System
-
-Based on UI UX Pro Max - Organic Biophilic style with agricultural theme.
-
-**Colors:**
-- Primary: `#15803D` (Crop Green)
-- Secondary: `#22C55E` (Fresh Sprout)
-- Accent: `#A16207` (Wheat Gold)
-- Background: `#F0FDF4` (Light Green)
-
-**Typography:**
-- Font: Inter (400, 500, 600, 700)
-
 ## License
 
 Proprietary - Sudo_Rootkit Team
